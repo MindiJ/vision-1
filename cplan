@@ -1,0 +1,1246 @@
+<div class="max-w-7xl mx-auto bg-white rounded-lg border border-gray-200 shadow-sm">
+    <!-- Header Section -->
+    <div class="p-6 border-b border-gray-200">
+        <div class="flex flex-wrap justify-between items-start mb-6">
+            <div>
+                <h1 class="text-2xl font-bold text-gray-800">Family Case Plan</h1>
+                <p class="text-sm text-gray-500">Jones Case | Case ID: J-45892-C</p>
+            </div>
+            <div class="flex items-center space-x-2 mt-4 md:mt-0">
+                <span class="text-sm font-medium text-gray-600">Plan Type</span>
+                <select class="border border-gray-300 rounded-md shadow-sm p-2 text-sm">
+                    <option>Initial</option>
+                    <option>Review</option>
+                    <option>Modification</option>
+                </select>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
+            <div>
+                <label class="text-gray-500 block mb-1">Date</label>
+                <p class="font-medium text-gray-800 p-2 border border-gray-300 rounded-md">10/14/2025</p>
+            </div>
+            <div>
+                <label class="text-gray-500 block mb-1">Worker</label>
+                <p class="font-medium text-gray-800 p-2 border border-gray-300 rounded-md">Josh Wilson</p>
+            </div>
+            <div>
+                <label class="text-gray-500 block mb-1">Current Juvenile Court Involvement</label>
+                <div class="flex items-center space-x-4 mt-2">
+                    <div class="flex items-center">
+                        <input type="radio" id="juvenile-yes" name="juvenile" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                        <label for="juvenile-yes" class="ml-2 block text-sm font-medium text-gray-700">Yes</label>
+                    </div>
+                    <div class="flex items-center">
+                        <input type="radio" id="juvenile-no" name="juvenile" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500" checked>
+                        <label for="juvenile-no" class="ml-2 block text-sm font-medium text-gray-700">No</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tab Navigation -->
+    <div class="border-b border-gray-200">
+        <nav class="-mb-px flex px-6 space-x-6" aria-label="Tabs">
+            <button onclick="changeTab(event, 'overview')" class="tab-active whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm">Overview</button>
+            <button onclick="changeTab(event, 'supports')" class="tab-inactive whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm">Supports/Safety</button>
+            <button onclick="changeTab(event, 'wellbeing')" class="tab-inactive whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm">Child Well-being</button>
+            <button onclick="changeTab(event, 'arrangements')" class="tab-inactive whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm">Living Arrangements</button>
+            <button onclick="changeTab(event, 'goals')" class="tab-inactive whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm">Goals/Planning</button>
+            <button onclick="changeTab(event, 'court')" class="tab-inactive whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm">Court</button>
+            <button onclick="changeTab(event, 'legal')" class="tab-inactive whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm">Legal/Compliance</button>
+        </nav>
+    </div>
+
+    <!-- Tab Content -->
+    <div class="p-6">
+        <!-- Overview Content -->
+        <div id="overview" class="tab-content">
+            <div class="flex justify-between items-center mb-4">
+                 <h2 class="text-lg font-semibold text-gray-900">Case Demographics</h2>
+                 <svg class="w-5 h-5 text-gray-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                </svg>
+            </div>
+           
+            <div class="space-y-8">
+                <!-- Children Section -->
+                <div>
+                    <h3 class="text-md font-semibold text-gray-800 mb-4">Child(ren)</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Emily Johnson Card -->
+                        <div class="border border-gray-200 rounded-lg p-4 space-y-3">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-bold text-gray-800">
+                                        <div>Emily</div>
+                                        <div>Johnson</div>
+                                    </h4>
+                                    <span class="text-xs text-gray-500">ID: P-12345</span>
+                                </div>
+                                <div class="text-xs font-semibold text-red-700 bg-red-100 border border-red-200 rounded-full px-2 py-1">
+                                    Safety Plan
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-600">F | Age: 17 | DOB: 07-01-2008</p>
+                            <div class="text-sm text-gray-700">
+                                <p><span class="font-medium">Home:</span> Sarah Johnson</p>
+                                <p>123 Main St, Ankeny, IA 50021</p>
+                                <p>Phone: 515-555-0101</p>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium text-gray-700">Permanency Goal</p>
+                                <p class="font-semibold text-indigo-600">Reunification</p>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium text-gray-700 mb-1">Possible Native American Heritage</p>
+                                <div class="flex items-center space-x-2">
+                                    <button class="text-sm px-3 py-1 rounded-full border">Yes</button>
+                                    <button class="text-sm px-3 py-1 rounded-full border bg-gray-200 text-gray-800 font-medium">No</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- David Smith Card -->
+                        <div class="border border-gray-200 rounded-lg p-4 space-y-3">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-bold text-gray-800">David Smith</h4>
+                                    <span class="text-xs text-gray-500">ID: P-67890</span>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-600">M | Age: 8 | DOB: 10-10-2017</p>
+                            <div class="text-sm text-gray-700">
+                                <div class="flex justify-between items-baseline">
+                                    <p><span class="font-medium">Relative Foster Care:</span> Jane and Joe White</p>
+                                    <p class="text-xs"><span class="font-medium">Removal Date:</span> 09-01-2025</p>
+                                </div>
+                                <p>789 Pine St, Ankeny, IA 50021</p>
+                                <p>Phone: 515-555-0102</p>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium text-gray-700">Permanency Goal</p>
+                                <p class="font-semibold text-indigo-600">Reunification</p>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium text-gray-700 mb-1">Possible Native American Heritage</p>
+                                <div class="flex items-center space-x-2">
+                                    <button class="text-sm px-3 py-1 rounded-full border">Yes</button>
+                                    <button class="text-sm px-3 py-1 rounded-full border bg-gray-200 text-gray-800 font-medium">No</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Jessica Doe Card -->
+                        <div class="border border-gray-200 rounded-lg p-4 space-y-3">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Jessica Doe</h4>
+                                    <span class="text-xs text-gray-500">ID: P-98765</span>
+                                </div>
+                                <div class="text-xs font-semibold text-blue-700 bg-blue-100 border border-blue-200 rounded-full px-2 py-1">
+                                    Safe Plan of Care
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-600">F | Age: 2 | DOB: 05-10-2023</p>
+                            <div class="text-sm text-gray-700">
+                                <div class="flex justify-between items-baseline">
+                                    <p><span class="font-medium">Foster Care:</span></p>
+                                    <p class="text-xs"><span class="font-medium">Removal Date:</span> 01-15-2025</p>
+                                </div>
+                                <p>789 Oak Ln, Ankeny, IA 50021</p>
+                                <p>Phone: 515-555-0104</p>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium text-gray-700">Permanency Goal</p>
+                                <p class="font-semibold text-indigo-600">Adoption</p>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium text-gray-700 mb-1">Possible Native American Heritage</p>
+                                <div class="flex items-center space-x-2">
+                                    <button class="text-sm px-3 py-1 rounded-full border">Yes</button>
+                                    <button class="text-sm px-3 py-1 rounded-full border bg-gray-200 text-gray-800 font-medium">No</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+                <!-- Parents/Guardians Section -->
+                <div>
+                    <h3 class="text-md font-semibold text-gray-800 mb-4">Parents/Guardians</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Sarah Johnson Card -->
+                        <div class="border border-gray-200 rounded-lg p-4 space-y-3">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Sarah Johnson</h4>
+                                    <span class="text-xs text-gray-500">ID: P-11223</span>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-600">F | Age: 35 | DOB: 05-15-1990</p>
+                            <div class="text-sm text-gray-700">
+                                <p class="font-medium">Mother (Emily Johnson, David Smith, Jessica Doe)</p>
+                                <p>123 Main St, Ankeny, IA 50021</p>
+                                <p>Phone: 515-555-0103</p>
+                            </div>
+                        </div>
+                        <!-- Michael Smith Card -->
+                        <div class="border border-gray-200 rounded-lg p-4 space-y-3">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Michael Smith</h4>
+                                    <span class="text-xs text-gray-500">ID: P-44556</span>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-600">M | Age: 37 | DOB: 03-20-1988</p>
+                            <div class="text-sm text-gray-700">
+                                <p class="font-medium">Father (Emily Johnson, David Smith, Jessica Doe)</p>
+                                <p>456 Oak Ave, Des Moines, IA 50309</p>
+                                <p>Phone: 515-555-0104</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 mt-8 border-t">
+                <h3 class="text-md font-semibold text-gray-800 mb-4">Reason for Agency Involvement and Safety Measures</h3>
+                <div class="space-y-6">
+                    <div>
+                        <label for="reason-involvement-overview" class="block text-sm font-medium text-gray-700 mb-1">Reason for Agency Involvement</label>
+                        <textarea id="reason-involvement-overview" name="reason-involvement-overview" rows="4" class="block w-full rounded-md border-gray-300 shadow-sm"></textarea>
+                    </div>
+                    <div>
+                        <label for="safety-assured-overview" class="block text-sm font-medium text-gray-700 mb-1">How Safety was assured</label>
+                        <textarea id="safety-assured-overview" name="safety-assured-overview" rows="4" class="block w-full rounded-md border-gray-300 shadow-sm"></textarea>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Supports & Safety Content -->
+        <div id="supports" class="tab-content hidden">
+            <div class="flex justify-between items-center mb-4">
+                <h2 class="text-lg font-semibold text-gray-900">Family Strengths, Services, and Supports</h2>
+                <svg class="w-5 h-5 text-gray-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M14.707 12.707a1 1 0 01-1.414 0L10 9.414l-3.293 3.293a1 1 0 01-1.414-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 010 1.414z" clip-rule="evenodd" />
+                </svg>
+            </div>
+            <div class="space-y-8">
+                <div>
+                    <label for="family-strengths" class="block text-sm font-medium text-gray-700 mb-1">Family Strengths</label>
+                    <textarea id="family-strengths" name="family-strengths" rows="4" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm">The family demonstrates a strong bond and expresses a desire to remain together. Sarah Johnson is actively engaged in services and shows a willingness to learn new parenting skills. Emily is a good student and helps care for her younger brother. The extended family, particularly the maternal grandmother, provides a strong support system.</textarea>
+                </div>
+
+                <div>
+                    <h3 class="text-md font-semibold text-gray-800 mb-2">Services Received</h3>
+                    <div class="overflow-x-auto border rounded-lg">
+                        <table class="min-w-full divide-y divide-gray-200">
+                            <thead class="bg-gray-50">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Services</th>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Service Provider</th>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Start Date</th>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">End Date</th>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Case Member(s)</th>
+                                </tr>
+                            </thead>
+                            <tbody class="bg-white divide-y divide-gray-200">
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Family Centered Services</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Central Iowa Family Services</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">09-10-2025</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500"></td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Emily Johnson</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Therapy</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Dr. Alan Grant</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">09-15-2025</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500"></td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">David Smith</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Therapy</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Dr. Alan Grant</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">09-15-2025</td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500"></td>
+                                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Sarah Johnson</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="mt-4">
+                        <label for="newly-identified-services" class="block text-sm font-medium text-gray-700 mb-1">Newly Identified/Referred Services</label>
+                        <textarea id="newly-identified-services" name="newly-identified-services" rows="4" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"></textarea>
+                    </div>
+                </div>
+
+                 <div>
+                    <label for="how-supports-help" class="block text-sm font-medium text-gray-700 mb-1">How Supports are Helping Case Members</label>
+                    <textarea id="how-supports-help" name="how-supports-help" rows="4" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"></textarea>
+                </div>
+                <div class="border-t pt-8 mt-8">
+                     <label for="family-risk-concerns" class="block text-md font-semibold text-gray-800 mb-2">Family Risk and Safety Concerns</label>
+                     <textarea id="family-risk-concerns" name="family-risk-concerns" rows="4" class="block w-full rounded-md border-gray-300 shadow-sm"></textarea>
+                </div>
+            </div>
+        </div>
+        <!-- Child Well-being Content -->
+        <div id="wellbeing" class="tab-content hidden space-y-8">
+            <div x-data="{ traffickingConcern: 'no' }">
+                <h3 class="text-md font-semibold text-gray-800 mb-2">Health Summary</h3>
+                <textarea rows="4" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm">Both children are up-to-date on well-child exams and immunizations. David was diagnosed with Asthma in May 2024 and has an inhaler for emergent use. Emily reports no significant health concerns. Both children have had routine dental cleanings in the last six months.</textarea>
+                
+                <div class="mt-6">
+                    <p class="text-sm font-medium text-gray-700">Has the youth(s) reported or are there any concerns of child(ren) being a victim of sex trafficking?</p>
+                    <div class="flex items-center space-x-4 mt-2">
+                        <div class="flex items-center">
+                            <input x-model="traffickingConcern" type="radio" id="trafficking-yes" name="trafficking" value="yes" class="h-4 w-4 text-indigo-600 border-gray-300">
+                            <label for="trafficking-yes" class="ml-2 block text-sm text-gray-700">Yes</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input x-model="traffickingConcern" type="radio" id="trafficking-no" name="trafficking" value="no" class="h-4 w-4 text-indigo-600 border-gray-300">
+                            <label for="trafficking-no" class="ml-2 block text-sm text-gray-700">No</label>
+                        </div>
+                    </div>
+                    <div x-show="traffickingConcern === 'yes'" x-cloak class="mt-4 space-y-4">
+                        <div>
+                            <label for="trafficking-child" class="block text-sm font-medium text-gray-700 mb-1">Indicate which child or children:</label>
+                            <select id="trafficking-child" name="trafficking-child" multiple class="block w-full md:w-1/2 rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm">
+                                <option>Emily Johnson</option>
+                                <option>David Smith</option>
+                                <option>Jessica Doe</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="trafficking-services" class="block text-sm font-medium text-gray-700 mb-1">Describe services that have been provided:</label>
+                            <textarea id="trafficking-services" name="trafficking-services" rows="4" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"></textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-md font-semibold text-gray-800 mb-2">Medications</h3>
+                <div class="overflow-x-auto border rounded-lg">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Medication</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Who Is Taking It?</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Dr. Prescribed</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Dose</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Albuterol Inhaler</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">David Smith</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Dr. Helen Cho</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">2 puffs as needed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="mt-8">
+                <h3 class="text-md font-semibold text-gray-800 mb-2">Health and Dental Visits</h3>
+                <div class="overflow-x-auto border rounded-lg">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Child</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Visit Type</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Date of Appointment</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Service Provided</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Diagnosis</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Provider Name</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Address of Provider</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Date Provided to Caretaker</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200 text-sm">
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">David Smith</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Medical</td>
+                                <td class="px-6 py-4 whitespace-nowrap">05/15/2024</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Asthma Check-up</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Asthma</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Ankeny Pediatrics</td>
+                                <td class="px-6 py-4 whitespace-nowrap">123 Health Ave, Ankeny, IA</td>
+                                <td class="px-6 py-4 whitespace-nowrap">05/20/2024</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Emily Johnson</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Dental</td>
+                                <td class="px-6 py-4 whitespace-nowrap">08/10/2025</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Routine Cleaning</td>
+                                <td class="px-6 py-4 whitespace-nowrap">N/A</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Ankeny Family Dentistry</td>
+                                <td class="px-6 py-4 whitespace-nowrap">456 Smile St, Ankeny, IA</td>
+                                <td class="px-6 py-4 whitespace-nowrap">08/15/2025</td>
+                            </tr>
+                             <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">David Smith</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Dental</td>
+                                <td class="px-6 py-4 whitespace-nowrap">08/10/2025</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Routine Cleaning</td>
+                                 <td class="px-6 py-4 whitespace-nowrap">N/A</td>
+                                 <td class="px-6 py-4 whitespace-nowrap">Ankeny Family Dentistry</td>
+                                <td class="px-6 py-4 whitespace-nowrap">456 Smile St, Ankeny, IA</td>
+                                <td class="px-6 py-4 whitespace-nowrap">08/15/2025</td>
+                            </tr>
+                             <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Jessica Doe</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Medical</td>
+                                <td class="px-6 py-4 whitespace-nowrap">09/01/2025</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Well-child Exam</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Healthy Development</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Ankeny Pediatrics</td>
+                                <td class="px-6 py-4 whitespace-nowrap">123 Health Ave, Ankeny, IA</td>
+                                <td class="px-6 py-4 whitespace-nowrap">09/02/2025</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-md font-semibold text-gray-800 mb-2">Educational Summary</h3>
+                <textarea rows="4" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm">Emily is in the 11th grade at Ankeny High School and is maintaining a 3.5 GPA. She is on track to graduate on time. David is in 2nd grade at Westwood Elementary and is meeting all academic benchmarks. Both children have good attendance records.</textarea>
+            </div>
+            
+            <div class="mt-6 space-y-6 border-t pt-6">
+                <div>
+                    <label for="edu-records-date" class="block text-sm font-medium text-gray-700">Date educational records given to the Caregiver(s):</label>
+                    <input type="text" id="edu-records-date" name="edu-records-date" class="mt-1 block w-full md:w-1/3 rounded-md border-gray-300 shadow-sm" placeholder="mm/dd/yyyy">
+                </div>
+                <div>
+                    <label for="edu-surrogate-info" class="block text-sm font-medium text-gray-700">Educational surrogate information:</label>
+                    <textarea id="edu-surrogate-info" name="edu-surrogate-info" rows="4" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm"></textarea>
+                </div>
+                <div>
+                    <p class="text-sm font-medium text-gray-700">Is the youth in Iowa Vocational Rehabilitation Services?</p>
+                    <div class="flex items-center space-x-4 mt-2">
+                        <div class="flex items-center">
+                            <input type="radio" id="voc-rehab-yes" name="voc-rehab" value="yes" class="h-4 w-4 text-indigo-600 border-gray-300">
+                            <label for="voc-rehab-yes" class="ml-2 block text-sm text-gray-700">Yes</label>
+                        </div>
+                        <div class="flex items-center">
+                            <input type="radio" id="voc-rehab-no" name="voc-rehab" value="no" class="h-4 w-4 text-indigo-600 border-gray-300">
+                            <label for="voc-rehab-no" class="ml-2 block text-sm text-gray-700">No</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                 <h3 class="text-md font-semibold text-gray-800 mb-2">Education Details</h3>
+                 <div class="overflow-x-auto border rounded-lg">
+                    <table class="min-w-full divide-y divide-gray-200 text-sm">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-4 py-2 text-left font-medium text-gray-500 uppercase tracking-wider">Child Name</th>
+                                <th class="px-4 py-2 text-left font-medium text-gray-500 uppercase tracking-wider">School Name</th>
+                                <th class="px-4 py-2 text-left font-medium text-gray-500 uppercase tracking-wider">Address</th>
+                                <th class="px-4 py-2 text-left font-medium text-gray-500 uppercase tracking-wider">Current Grade</th>
+                                <th class="px-4 py-2 text-left font-medium text-gray-500 uppercase tracking-wider">Regular Attendance</th>
+                                <th class="px-4 py-2 text-left font-medium text-gray-500 uppercase tracking-wider">Working at Grade Level</th>
+                                <th class="px-4 py-2 text-left font-medium text-gray-500 uppercase tracking-wider">Anticipated Graduation Date</th>
+                                <th class="px-4 py-2 text-left font-medium text-gray-500 uppercase tracking-wider">IEP/504</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-2 whitespace-nowrap font-medium text-gray-900">Emily Johnson</td>
+                                <td class="px-4 py-2">
+                                    <div>Ankeny</div>
+                                    <div>High School</div>
+                                </td>
+                                <td class="px-4 py-2 text-sm text-gray-500">
+                                    <div>123 School Rd</div>
+                                    <div>Ankeny, IA</div>
+                                </td>
+                                <td class="px-4 py-2 whitespace-nowrap">11th</td>
+                                <td class="px-4 py-2 whitespace-nowrap">Yes</td>
+                                <td class="px-4 py-2 whitespace-nowrap">Yes</td>
+                                <td class="px-4 py-2 whitespace-nowrap">05-25-2027</td>
+                                <td class="px-4 py-2 whitespace-nowrap">None</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 whitespace-nowrap font-medium text-gray-900">David Smith</td>
+                                <td class="px-4 py-2">
+                                    <div>Westwood</div>
+                                    <div>Elementary</div>
+                                </td>
+                                <td class="px-4 py-2 text-sm text-gray-500">
+                                    <div>456 School Rd</div>
+                                    <div>Ankeny, IA</div>
+                                </td>
+                                <td class="px-4 py-2 whitespace-nowrap">2nd</td>
+                                <td class="px-4 py-2 whitespace-nowrap">Yes</td>
+                                <td class="px-4 py-2 whitespace-nowrap">Yes</td>
+                                <td class="px-4 py-2 whitespace-nowrap">05-25-2036</td>
+                                <td class="px-4 py-2">
+                                    <div>IEP</div>
+                                    <div class="text-xs text-gray-500">09-01-2025</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="border rounded-lg p-4 bg-gray-50">
+                 <p class="font-bold text-gray-800">Jessica Doe (Daycare)</p>
+                 <p class="text-sm text-gray-600">Little Sprouts Daycare</p>
+                 <p class="text-sm text-gray-600">123 Sunshine Ave, Ankeny, IA</p>
+                <div class="mt-4 space-y-2">
+                    <div>
+                        <p class="text-sm font-medium text-gray-700">Does the child have an Individual Family Service Plan (IFSP)?</p>
+                        <div class="flex items-center space-x-4 mt-1">
+                            <div class="flex items-center">
+                                <input type="radio" id="ifsp-yes" name="ifsp" class="h-4 w-4 text-indigo-600 border-gray-300">
+                                <label for="ifsp-yes" class="ml-2 block text-sm text-gray-700">Yes</label>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" id="ifsp-no" name="ifsp" class="h-4 w-4 text-indigo-600 border-gray-300" checked>
+                                <label for="ifsp-no" class="ml-2 block text-sm text-gray-700">No</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-sm font-medium text-gray-700">Has there been a referral to AEA?</p>
+                        <div class="flex items-center space-x-4 mt-1">
+                            <div class="flex items-center">
+                                <input type="radio" id="aea-yes" name="aea" class="h-4 w-4 text-indigo-600 border-gray-300">
+                                <label for="aea-yes" class="ml-2 block text-sm text-gray-700">Yes</label>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" id="aea-no" name="aea" class="h-4 w-4 text-indigo-600 border-gray-300" checked>
+                                <label for="aea-no" class="ml-2 block text-sm text-gray-700">No</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-md font-semibold text-gray-800 mb-2">Child(ren) Strengths</h3>
+                <textarea rows="4" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm">Emily is resilient, articulate, and performs well academically. She is protective of her younger brother. David is an energetic and affectionate child who responds well to structure and routine.</textarea>
+            </div>
+
+             <div>
+                <h3 class="text-md font-semibold text-gray-800 mb-2">Child(ren) Vulnerabilities</h3>
+                <textarea rows="4" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm">David's asthma requires consistent monitoring and access to his inhaler. Emily exhibits some anxiety and may benefit from individual counseling to process the family's situation. Both children are vulnerable to the emotional impact of their parents' substance abuse history.</textarea>
+            </div>
+
+        </div>
+        <!-- Living Arrangements Content -->
+        <div id="arrangements" class="tab-content hidden space-y-8">
+            <div>
+                <div class="flex justify-between items-center mb-4">
+                    <h2 class="text-lg font-semibold text-gray-900">Out Of Home Living Arrangements</h2>
+                    <svg class="w-5 h-5 text-gray-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                       <path fill-rule="evenodd" d="M14.707 12.707a1 1 0 01-1.414 0L10 9.414l-3.293 3.293a1 1 0 01-1.414-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 010 1.414z" clip-rule="evenodd" />
+                   </svg>
+               </div>
+               <div class="space-y-6">
+                   <!-- Child Assessments in a Grid -->
+                   <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                       <!-- David Smith Assessment -->
+                       <div class="border rounded-lg p-4">
+                           <p class="font-bold text-gray-800">David Smith</p>
+                           <p class="text-sm text-gray-500 mb-4">Current Removal Date: 09-01-2025</p>
+                           <div class="space-y-4 text-sm">
+                               <p><span class="font-medium text-gray-700">Has the child been in foster care for 15 of the last 22 months?</span> Yes</p>
+                               <div>
+                                   <label class="block font-medium text-gray-700 mb-1">Termination is not appropriate because:</label>
+                                   <select class="w-full border-gray-300 rounded-md shadow-sm">
+                                       <option selected>Child is being cared for by relatives</option>
+                                       <option>Another reason</option>
+                                   </select>
+                               </div>
+                                <div>
+                                    <p class="font-medium text-gray-700 mb-2">Is the current living arrangement stable?</p>
+                                    <div class="flex items-center space-x-4">
+                                        <div class="flex items-center"><input type="radio" name="stable-david" class="h-4 w-4 text-indigo-600"><label class="ml-2">Yes</label></div>
+                                        <div class="flex items-center"><input type="radio" name="stable-david" class="h-4 w-4 text-indigo-600"><label class="ml-2">No</label></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <p class="font-medium text-gray-700 mb-2">Is the current living arrangement sufficient to achieve the permanency goal without further need to move the child?</p>
+                                    <div class="flex items-center space-x-4">
+                                        <div class="flex items-center"><input type="radio" name="sufficient-david" class="h-4 w-4 text-indigo-600"><label class="ml-2">Yes</label></div>
+                                        <div class="flex items-center"><input type="radio" name="sufficient-david" class="h-4 w-4 text-indigo-600"><label class="ml-2">No</label></div>
+                                    </div>
+                                </div>
+                           </div>
+                       </div>
+                       <!-- Jessica Doe Assessment -->
+                       <div class="border rounded-lg p-4">
+                            <p class="font-bold text-gray-800">Jessica Doe</p>
+                            <p class="text-sm text-gray-500 mb-4">Current Removal Date: 01-15-2025</p>
+                            <div class="space-y-4 text-sm">
+                                <p><span class="font-medium text-gray-700">Has the child been in foster care for 15 of the last 22 months?</span> No</p>
+                                <div>
+                                    <label class="block font-medium text-gray-700 mb-1">Termination is not appropriate because:</label>
+                                    <select class="w-full border-gray-300 rounded-md shadow-sm">
+                                        <option selected>Child is being cared for by relatives</option>
+                                        <option>Another reason</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <p class="font-medium text-gray-700 mb-2">Is the current living arrangement stable?</p>
+                                    <div class="flex items-center space-x-4">
+                                        <div class="flex items-center"><input type="radio" name="stable-jessica" class="h-4 w-4 text-indigo-600"><label class="ml-2">Yes</label></div>
+                                        <div class="flex items-center"><input type="radio" name="stable-jessica" class="h-4 w-4 text-indigo-600"><label class="ml-2">No</label></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <p class="font-medium text-gray-700 mb-2">Is the current living arrangement sufficient to achieve the permanency goal without further need to move the child?</p>
+                                    <div class="flex items-center space-x-4">
+                                        <div class="flex items-center"><input type="radio" name="sufficient-jessica" class="h-4 w-4 text-indigo-600"><label class="ml-2">Yes</label></div>
+                                        <div class="flex items-center"><input type="radio" name="sufficient-jessica" class="h-4 w-4 text-indigo-600"><label class="ml-2">No</label></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activities to Support Caregiver -->
+                    <div class="border rounded-lg p-4">
+                        <h3 class="font-semibold text-gray-800 mb-4">Activities to Support Caregiver</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <p class="font-medium text-gray-700 mb-2 text-sm">Select Caregiver(s)</p>
+                                <div class="space-y-2 text-sm">
+                                    <div class="flex items-center">
+                                        <input type="checkbox" id="sarah-johnson" name="caregiver" class="h-4 w-4 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500">
+                                        <label for="sarah-johnson" class="ml-3 block text-sm text-gray-900">Sarah Johnson</label>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <input type="checkbox" id="michael-smith" name="caregiver" class="h-4 w-4 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500">
+                                        <label for="michael-smith" class="ml-3 block text-sm text-gray-900">Michael Smith</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <label for="support-activities" class="block font-medium text-gray-700 mb-1 text-sm">Describe activities planned to support the caregiver(s):</label>
+                                <textarea id="support-activities" rows="4" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"></textarea>
+                            </div>
+                        </div>
+                    </div>
+               </div>
+            </div>
+            <div>
+                <div class="flex justify-between items-center mb-4">
+                    <h2 class="text-lg font-semibold text-gray-900">History of Living Arrangements</h2>
+                    <svg class="w-5 h-5 text-gray-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                       <path fill-rule="evenodd" d="M14.707 12.707a1 1 0 01-1.414 0L10 9.414l-3.293 3.293a1 1 0 01-1.414-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 010 1.414z" clip-rule="evenodd" />
+                   </svg>
+               </div>
+                <div class="overflow-x-auto border rounded-lg">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Child Name</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Living Arrangement Type</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Caregiver/Facility</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Start Date</th>
+                                <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">End Date</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200 text-sm">
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">David Smith</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Emergency Foster Care</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Safe Haven Shelter</td>
+                                <td class="px-6 py-4 whitespace-nowrap">08-15-2025</td>
+                                <td class="px-6 py-4 whitespace-nowrap">09-01-2025</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Jessica Doe</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Emergency Foster Care</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Bright Futures Home</td>
+                                <td class="px-6 py-4 whitespace-nowrap">01-15-2025</td>
+                                <td class="px-6 py-4 whitespace-nowrap">02-01-2025</td>
+                            </tr>
+                             <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Jessica Doe</td>
+                                <td class="px-6 py-4 whitespace-nowrap">Foster Care</td>
+                                <td class="px-6 py-4 whitespace-nowrap">The Miller Family</td>
+                                <td class="px-6 py-4 whitespace-nowrap">02-01-2025</td>
+                                <td class="px-6 py-4 whitespace-nowrap">07-20-2025</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div id="goals" class="tab-content hidden space-y-8">
+            <div>
+                <h2 class="text-lg font-semibold text-gray-900 mb-4">Goals and Planning</h2>
+                <div class="space-y-6">
+                    <div>
+                        <label for="family-voice" class="block text-sm font-medium text-gray-700 mb-1">Family Voice</label>
+                        <textarea id="family-voice" rows="4" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm">Sarah and Michael state their main goal is to have their children return home. They understand the need for services and are committed to completing their substance abuse treatment program. Emily has expressed a desire to return home but also enjoys the stability of her current placement.</textarea>
+                    </div>
+
+                    <div class="border border-gray-200 rounded-lg p-4 space-y-4">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-md font-semibold text-gray-800">Goal</h3>
+                            <button class="text-gray-400 hover:text-gray-600">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M9 2a1 1 0 00-.894.553L7.382 4H4a1 1 0 000 2v10a2 2 0 002 2h8a2 2 0 002-2V6a1 1 0 100-2h-3.382l-.724-1.447A1 1 0 0011 2H9zM7 8a1 1 0 012 0v6a1 1 0 11-2 0V8zm4 0a1 1 0 012 0v6a1 1 0 11-2 0V8z" clip-rule="evenodd" />
+                                </svg>
+                            </button>
+                        </div>
+                        <textarea rows="4" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm" placeholder="Goal"></textarea>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 text-xs text-gray-500 font-medium">
+                            <div>
+                                <label class="block mb-1">DATE ESTABLISHED</label>
+                                <input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm" placeholder="mm/dd/yyyy">
+                            </div>
+                            <div>
+                                <label class="block mb-1">ACTION STEPS</label>
+                                <input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm">
+                            </div>
+                            <div>
+                                <label class="block mb-1">WHO IS RESPONSIBLE?</label>
+                                <input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm">
+                            </div>
+                            <div>
+                                <label class="block mb-1">BY WHEN</label>
+                                <input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm" placeholder="mm/dd/yyyy">
+                            </div>
+                            <div>
+                                <label class="block mb-1">COMPLETION DATE</label>
+                                <input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm" placeholder="mm/dd/yyyy">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                         <button class="px-4 py-2 text-sm font-medium text-white bg-indigo-600 border border-transparent rounded-md shadow-sm hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                            + Add New Goal
+                        </button>
+                    </div>
+
+                    <div class="border border-gray-200 rounded-lg p-4 space-y-4">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-md font-semibold text-gray-800">Concurrent Plan</h3>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="min-w-full">
+                                <thead class="bg-gray-100">
+                                    <tr>
+                                        <th class="px-4 py-2 text-left text-sm font-medium text-gray-600">Child</th>
+                                        <th class="px-4 py-2 text-left text-sm font-medium text-gray-600">Date of Removal</th>
+                                        <th class="px-4 py-2 text-left text-sm font-medium text-gray-600">Date of Last Staffing</th>
+                                        <th class="px-4 py-2 text-left text-sm font-medium text-gray-600">Permanency Goal</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-blue-50">
+                                    <tr>
+                                        <td class="border-t border-gray-200 px-4 py-2 text-sm text-indigo-600 font-medium hover:underline cursor-pointer">Jessica Doe</td>
+                                        <td class="border-t border-gray-200 px-4 py-2 text-sm text-gray-700">01-15-2025</td>
+                                        <td class="border-t border-gray-200 px-4 py-2 text-sm text-gray-700">10-15-2025</td>
+                                        <td class="border-t border-gray-200 px-4 py-2 text-sm text-gray-700">Adoption</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="border-t border-gray-200 px-4 py-2 text-sm text-indigo-600 font-medium hover:underline cursor-pointer">David Smith</td>
+                                        <td class="border-t border-gray-200 px-4 py-2 text-sm text-gray-700">09-01-2025</td>
+                                        <td class="border-t border-gray-200 px-4 py-2 text-sm text-gray-700">10-15-2025</td>
+                                        <td class="border-t border-gray-200 px-4 py-2 text-sm text-gray-700">Reunify with Parents</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="flex justify-end mt-2">
+                            <div class="text-xs border border-gray-400 p-1 text-center">
+                                <div>90 Day Staffing</div>
+                                <div>Due 01-13-2026</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="border border-gray-200 rounded-lg p-4 space-y-4">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-md font-semibold text-gray-800">Prevention Plan</h3>
+                            <div class="flex space-x-2">
+                                <button class="p-1 text-gray-500 hover:text-gray-700">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+                                    </svg>
+                                </button>
+                                 <button class="p-1 text-gray-500 hover:text-gray-700">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.5L14.732 3.732z" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="min-w-full divide-y divide-gray-200 text-sm">
+                                <thead class="bg-gray-50">
+                                    <tr>
+                                        <th class="px-4 py-2 text-left font-medium text-gray-500 uppercase tracking-wider">Child</th>
+                                        <th class="px-4 py-2 text-left font-medium text-gray-500 uppercase tracking-wider">Start Date</th>
+                                        <th class="px-4 py-2 text-left font-medium text-gray-500 uppercase tracking-wider">End Date</th>
+                                        <th class="px-4 py-2 text-left font-medium text-gray-500 uppercase tracking-wider">Candidate for Foster Care</th>
+                                        <th class="px-4 py-2 text-left font-medium text-gray-500 uppercase tracking-wider">Currently Pregnant/Parenting</th>
+                                        <th class="px-4 py-2 text-left font-medium text-gray-500 uppercase tracking-wider">Services to Meet the Foster Care Prevention Strategy</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200">
+                                    <tr>
+                                        <td class="px-4 py-2 whitespace-nowrap font-medium text-indigo-600 hover:underline cursor-pointer">Emily Johnson</td>
+                                        <td class="px-4 py-2 whitespace-nowrap">10-15-2025</td>
+                                        <td class="px-4 py-2 whitespace-nowrap"></td>
+                                        <td class="px-4 py-2 text-center">
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor">
+                                              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                                            </svg>
+                                        </td>
+                                        <td class="px-4 py-2 text-center">
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor">
+                                              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                                            </svg>
+                                        </td>
+                                        <td class="px-4 py-2 whitespace-nowrap">Family Casework, SafeCare</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-4 py-2 whitespace-nowrap font-medium text-indigo-600 hover:underline cursor-pointer">David Smith</td>
+                                        <td class="px-4 py-2 whitespace-nowrap">10-15-2025</td>
+                                        <td class="px-4 py-2 whitespace-nowrap"></td>
+                                        <td class="px-4 py-2 text-center">
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor">
+                                              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                                            </svg>
+                                        </td>
+                                         <td class="px-4 py-2 text-center">
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor">
+                                              <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                                            </svg>
+                                        </td>
+                                        <td class="px-4 py-2 whitespace-nowrap">Family Casework, SafeCare</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Foster Care Strategy -->
+                    <div x-data="{ editing: false }" class="border border-gray-200 rounded-lg p-4 space-y-2">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-md font-semibold text-gray-800">Foster Care Strategy</h3>
+                            <button @click="editing = !editing" class="p-1 text-gray-500 hover:text-gray-700">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.5L14.732 3.732z" />
+                                </svg>
+                            </button>
+                        </div>
+                         <p class="text-xs text-gray-500">By Josh Wilson on 10/16/2025 at 8:54 AM</p>
+                         <div x-show="!editing" class="text-sm text-gray-700 pt-2">
+                            The foster care prevention strategy for Emily and David includes continuing with Family Casework and SafeCare services. The focus is on enhancing parental protective capacities and ensuring a safe home environment to prevent entry into foster care.
+                         </div>
+                         <div x-show="editing" x-cloak>
+                            <textarea rows="4" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm">The foster care prevention strategy for Emily and David includes continuing with Family Casework and SafeCare services. The focus is on enhancing parental protective capacities and ensuring a safe home environment to prevent entry into foster care.</textarea>
+                            <button @click="editing = false" class="mt-2 px-3 py-1 text-xs font-medium text-white bg-indigo-600 rounded-md hover:bg-indigo-700">Save</button>
+                         </div>
+                    </div>
+
+                    <!-- Update on Prevention Services -->
+                    <div x-data="{ editing: false }" class="border border-gray-200 rounded-lg p-4 space-y-2">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-md font-semibold text-gray-800">Update on Prevention Services</h3>
+                            <button @click="editing = !editing" class="p-1 text-gray-500 hover:text-gray-700">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.5L14.732 3.732z" />
+                                </svg>
+                            </button>
+                        </div>
+                        <p class="text-xs text-gray-500">By Josh Wilson on 10/16/2025 at 8:54 AM</p>
+                        <div x-show="!editing" class="text-sm text-gray-700 pt-2 min-h-[4rem]">
+                            The family has been actively participating in the prescribed services.
+                        </div>
+                        <div x-show="editing" x-cloak>
+                            <textarea rows="4" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm">The family has been actively participating in the prescribed services.</textarea>
+                            <button @click="editing = false" class="mt-2 px-3 py-1 text-xs font-medium text-white bg-indigo-600 rounded-md hover:bg-indigo-700">Save</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div id="court" class="tab-content hidden space-y-8">
+            <div>
+                <div class="flex justify-between items-center mb-4">
+                    <h2 class="text-lg font-semibold text-gray-900">Court Case Information</h2>
+                    <svg class="w-5 h-5 text-gray-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                       <path fill-rule="evenodd" d="M14.707 12.707a1 1 0 01-1.414 0L10 9.414l-3.293 3.293a1 1 0 01-1.414-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 010 1.414z" clip-rule="evenodd" />
+                   </svg>
+                </div>
+                <div class="space-y-6">
+                    <div class="bg-blue-50 p-4 rounded-lg grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <p class="text-sm font-medium text-gray-700">Next Hearing Date: <span class="font-bold text-gray-900">10-15-2025</span></p>
+                        </div>
+                        <div>
+                            <label for="hearing-type" class="text-sm font-medium text-gray-700">Type of Hearing:</label>
+                            <select id="hearing-type" class="mt-1 w-full border-gray-300 rounded-md shadow-sm text-sm">
+                                <option>Adjudication</option>
+                                <option>Initial Hearing</option>
+                                <option>Dispositional Hearing</option>
+                                <option>Review Hearing</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-md font-semibold text-gray-800 mb-2">Juvenile Court Numbers</h3>
+                        <ul class="list-disc list-inside text-sm text-gray-700 space-y-1">
+                            <li><span class="font-bold">Emily Johnson:</span> JVJV12345</li>
+                            <li><span class="font-bold">David Smith:</span> JVJV67890</li>
+                            <li><span class="font-bold">Jessica Doe:</span> JVJV11223</li>
+                        </ul>
+                    </div>
+                    
+                    <div x-data="{ adjudicated: 'no' }">
+                         <p class="text-sm font-medium text-gray-700">Any youth adjudicated delinquent?</p>
+                        <div class="flex items-center space-x-4 mt-2">
+                            <div class="flex items-center">
+                                <input x-model="adjudicated" type="radio" id="delinquent-yes" name="delinquent" value="yes" class="h-4 w-4 text-indigo-600 border-gray-300">
+                                <label for="delinquent-yes" class="ml-2 block text-sm text-gray-700">Yes</label>
+                            </div>
+                            <div class="flex items-center">
+                                <input x-model="adjudicated" type="radio" id="delinquent-no" name="delinquent" value="no" class="h-4 w-4 text-indigo-600 border-gray-300">
+                                <label for="delinquent-no" class="ml-2 block text-sm text-gray-700">No</label>
+                            </div>
+                        </div>
+                        <div x-show="adjudicated === 'yes'" x-cloak class="mt-4 space-y-4 border-t pt-4">
+                            <div>
+                                <p class="text-sm font-medium text-gray-700 mb-2">Select which child(ren):</p>
+                                <div class="space-y-2">
+                                    <div class="flex items-center">
+                                        <input type="checkbox" id="delinquent-emily" name="delinquent-child" class="h-4 w-4 text-indigo-600 border-gray-300 rounded">
+                                        <label for="delinquent-emily" class="ml-2 text-sm text-gray-700">Emily Johnson</label>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <input type="checkbox" id="delinquent-david" name="delinquent-child" class="h-4 w-4 text-indigo-600 border-gray-300 rounded">
+                                        <label for="delinquent-david" class="ml-2 text-sm text-gray-700">David Smith</label>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <input type="checkbox" id="delinquent-jessica" name="delinquent-child" class="h-4 w-4 text-indigo-600 border-gray-300 rounded">
+                                        <label for="delinquent-jessica" class="ml-2 text-sm text-gray-700">Jessica Doe</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <label for="delinquent-explanation" class="block text-sm font-medium text-gray-700 mb-1">Please Explain:</label>
+                                <textarea id="delinquent-explanation" rows="4" class="block w-full rounded-md border-gray-300 shadow-sm"></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="court-recommendations" class="block text-sm font-medium text-gray-700 mb-1">Court Recommendations</label>
+                        <textarea id="court-recommendations" rows="4" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"></textarea>
+                    </div>
+                    
+                    <div>
+                        <label for="reasonable-efforts" class="block text-sm font-medium text-gray-700 mb-1">Reasonable/Active Efforts</label>
+                        <textarea id="reasonable-efforts" rows="4" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"></textarea>
+                    </div>
+
+                    <div>
+                        <h3 class="text-md font-semibold text-gray-800 mb-2">Hearing History</h3>
+                        <div class="overflow-x-auto border rounded-lg">
+                            <table class="min-w-full divide-y divide-gray-200">
+                                <thead class="bg-gray-50">
+                                    <tr>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Date</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Type</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Disposition</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200 text-sm">
+                                    <tr>
+                                        <td class="px-6 py-4 whitespace-nowrap">08-01-2025</td>
+                                        <td class="px-6 py-4 whitespace-nowrap">Initial Hearing</td>
+                                        <td class="px-6 py-4 whitespace-nowrap">Custody to HHS</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-6 py-4 whitespace-nowrap">09-15-2025</td>
+                                        <td class="px-6 py-4 whitespace-nowrap">Adjudication</td>
+                                        <td class="px-6 py-4 whitespace-nowrap">Custody to HHS</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="legal" class="tab-content hidden space-y-8">
+             <div x-data="{ open: true }">
+                <div @click="open = !open" class="flex justify-between items-center mb-4 cursor-pointer">
+                    <h2 class="text-lg font-semibold text-gray-900">Native American/ICWA</h2>
+                    <svg class="w-5 h-5 text-gray-500 transition-transform" :class="{'rotate-180': !open}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                       <path fill-rule="evenodd" d="M14.707 12.707a1 1 0 01-1.414 0L10 9.414l-3.293 3.293a1 1 0 01-1.414-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 010 1.414z" clip-rule="evenodd" />
+                   </svg>
+               </div>
+                <div x-show="open" x-cloak class="space-y-6 text-sm">
+                    <div>
+                        <div class="bg-gray-100 p-2 border border-b-0 border-gray-300 rounded-t-lg">
+                            <p class="text-sm font-medium text-gray-800">
+                                ICWA <span class="text-red-600 font-normal">(applicable, completed in a separate tab)</span>
+                            </p>
+                        </div>
+                        <div class="overflow-x-auto border border-gray-300 rounded-b-lg">
+                            <table class="min-w-full">
+                                <thead class="bg-gray-50">
+                                    <tr>
+                                        <th class="px-4 py-2 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Name of Person who reported Native American Heritage</th>
+                                        <th class="px-4 py-2 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Role/Relation to the Child(ren)</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white">
+                                    <tr>
+                                        <td class="px-4 py-2 border-t border-gray-200"><input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm"></td>
+                                        <td class="px-4 py-2 border-t border-gray-200"><input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm"></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                     <div class="overflow-x-auto border rounded-lg">
+                        <table class="min-w-full divide-y divide-gray-200">
+                            <thead class="bg-gray-50">
+                                <tr>
+                                    <th class="px-4 py-2 text-left text-xs font-medium text-gray-500 uppercase">Tribe Name</th>
+                                    <th class="px-4 py-2 text-left text-xs font-medium text-gray-500 uppercase">Child(ren) & Eligibility Status</th>
+                                    <th class="px-4 py-2 text-left text-xs font-medium text-gray-500 uppercase">Date Inquiry Sent</th>
+                                    <th class="px-4 py-2 text-left text-xs font-medium text-gray-500 uppercase">Tribe Response Date</th>
+                                </tr>
+                            </thead>
+                            <tbody class="bg-white divide-y divide-gray-200">
+                                <tr>
+                                    <td class="px-4 py-2 align-top"><input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm"></td>
+                                    <td class="px-4 py-2">
+                                        <div class="space-y-2">
+                                            <div x-data="{ selected: false }" class="flex items-center justify-between space-x-4">
+                                                <div class="flex items-center">
+                                                    <input x-model="selected" type="checkbox" id="icwa-child-emily-1" name="icwa-child-1" class="h-4 w-4 text-indigo-600 border-gray-300 rounded">
+                                                    <label for="icwa-child-emily-1" class="ml-2 text-sm text-gray-700">Emily Johnson</label>
+                                                </div>
+                                                <select x-show="selected" x-cloak class="border-gray-300 rounded-md shadow-sm text-sm w-32">
+                                                    <option>Select...</option>
+                                                    <option>Eligible</option>
+                                                    <option>Noneligible</option>
+                                                    <option>Enrolled</option>
+                                                </select>
+                                            </div>
+                                            <div x-data="{ selected: false }" class="flex items-center justify-between space-x-4">
+                                                <div class="flex items-center">
+                                                    <input x-model="selected" type="checkbox" id="icwa-child-david-1" name="icwa-child-1" class="h-4 w-4 text-indigo-600 border-gray-300 rounded">
+                                                    <label for="icwa-child-david-1" class="ml-2 text-sm text-gray-700">David Smith</label>
+                                                </div>
+                                                <select x-show="selected" x-cloak class="border-gray-300 rounded-md shadow-sm text-sm w-32">
+                                                    <option>Select...</option>
+                                                    <option>Eligible</option>
+                                                    <option>Noneligible</option>
+                                                    <option>Enrolled</option>
+                                                </select>
+                                            </div>
+                                            <div x-data="{ selected: false }" class="flex items-center justify-between space-x-4">
+                                                <div class="flex items-center">
+                                                    <input x-model="selected" type="checkbox" id="icwa-child-jessica-1" name="icwa-child-1" class="h-4 w-4 text-indigo-600 border-gray-300 rounded">
+                                                    <label for="icwa-child-jessica-1" class="ml-2 text-sm text-gray-700">Jessica Doe</label>
+                                                </div>
+                                                <select x-show="selected" x-cloak class="border-gray-300 rounded-md shadow-sm text-sm w-32">
+                                                    <option>Select...</option>
+                                                    <option>Eligible</option>
+                                                    <option>Noneligible</option>
+                                                    <option>Enrolled</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="px-4 py-2 align-top"><input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm" placeholder="mm/dd/yyyy"></td>
+                                    <td class="px-4 py-2 align-top"><input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm" placeholder="mm/dd/yyyy"></td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-2 align-top"><input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm"></td>
+                                    <td class="px-4 py-2">
+                                        <div class="space-y-2">
+                                             <div x-data="{ selected: false }" class="flex items-center justify-between space-x-4">
+                                                <div class="flex items-center">
+                                                    <input x-model="selected" type="checkbox" id="icwa-child-emily-2" name="icwa-child-2" class="h-4 w-4 text-indigo-600 border-gray-300 rounded">
+                                                    <label for="icwa-child-emily-2" class="ml-2 text-sm text-gray-700">Emily Johnson</label>
+                                                </div>
+                                                <select x-show="selected" x-cloak class="border-gray-300 rounded-md shadow-sm text-sm w-32">
+                                                    <option>Select...</option>
+                                                    <option>Eligible</option>
+                                                    <option>Noneligible</option>
+                                                    <option>Enrolled</option>
+                                                </select>
+                                            </div>
+                                            <div x-data="{ selected: false }" class="flex items-center justify-between space-x-4">
+                                                <div class="flex items-center">
+                                                    <input x-model="selected" type="checkbox" id="icwa-child-david-2" name="icwa-child-2" class="h-4 w-4 text-indigo-600 border-gray-300 rounded">
+                                                    <label for="icwa-child-david-2" class="ml-2 text-sm text-gray-700">David Smith</label>
+                                                </div>
+                                                <select x-show="selected" x-cloak class="border-gray-300 rounded-md shadow-sm text-sm w-32">
+                                                    <option>Select...</option>
+                                                    <option>Eligible</option>
+                                                    <option>Noneligible</option>
+                                                    <option>Enrolled</option>
+                                                </select>
+                                            </div>
+                                            <div x-data="{ selected: false }" class="flex items-center justify-between space-x-4">
+                                                <div class="flex items-center">
+                                                    <input x-model="selected" type="checkbox" id="icwa-child-jessica-2" name="icwa-child-2" class="h-4 w-4 text-indigo-600 border-gray-300 rounded">
+                                                    <label for="icwa-child-jessica-2" class="ml-2 text-sm text-gray-700">Jessica Doe</label>
+                                                </div>
+                                                <select x-show="selected" x-cloak class="border-gray-300 rounded-md shadow-sm text-sm w-32">
+                                                    <option>Select...</option>
+                                                    <option>Eligible</option>
+                                                    <option>Noneligible</option>
+                                                    <option>Enrolled</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="px-4 py-2 align-top"><input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm" placeholder="mm/dd/yyyy"></td>
+                                    <td class="px-4 py-2 align-top"><input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm" placeholder="mm/dd/yyyy"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="space-y-4 pt-4">
+                        <div class="flex items-center space-x-4">
+                            <p class="font-medium text-gray-700">Has the tribe determined ICWA eligibility?</p>
+                            <input type="checkbox" id="icwa-eligibility-yes" class="h-4 w-4 text-indigo-600 border-gray-300 rounded"><label for="icwa-eligibility-yes" class="ml-2">Yes</label>
+                            <input type="checkbox" id="icwa-eligibility-no" class="h-4 w-4 text-indigo-600 border-gray-300 rounded"><label for="icwa-eligibility-no" class="ml-2">No</label>
+                        </div>
+                         <div>
+                            <label for="icwa-which-tribe" class="block font-medium text-gray-700">If yes, which Tribe(s)?</label>
+                            <input type="text" id="icwa-which-tribe" class="mt-1 w-full md:w-1/2 border-gray-300 rounded-md shadow-sm">
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <p class="font-medium text-gray-700">Has a tribe intervened?</p>
+                            <input type="checkbox" id="icwa-intervened-yes" class="h-4 w-4 text-indigo-600 border-gray-300 rounded"><label for="icwa-intervened-yes" class="ml-2">Yes</label>
+                            <input type="checkbox" id="icwa-intervened-no" class="h-4 w-4 text-indigo-600 border-gray-300 rounded"><label for="icwa-intervened-no" class="ml-2">No</label>
+                        </div>
+                        <div>
+                            <label for="icwa-tribe-rep" class="block font-medium text-gray-700">Tribe representative name(s) and contact information: <span class="text-red-600 font-normal">Save Tribal response in file manager</span></label>
+                            <textarea id="icwa-tribe-rep" rows="3" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm"></textarea>
+                        </div>
+                         <div class="flex items-center space-x-4">
+                            <p class="font-medium text-gray-700">Has a court order been issued to determine if ICWA applies?</p>
+                            <input type="checkbox" id="icwa-order-yes" class="h-4 w-4 text-indigo-600 border-gray-300 rounded"><label for="icwa-order-yes" class="ml-2">Yes</label>
+                            <input type="checkbox" id="icwa-order-no" class="h-4 w-4 text-indigo-600 border-gray-300 rounded"><label for="icwa-order-no" class="ml-2">No</label>
+                        </div>
+                        <div>
+                            <label for="icwa-order-date" class="block font-medium text-gray-700">Date order was filed:</label>
+                            <input type="text" id="icwa-order-date" class="mt-1 w-full md:w-1/3 border-gray-300 rounded-md shadow-sm" placeholder="mm/dd/yyyy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+             <div x-data="{ open: true }">
+                <div @click="open = !open" class="flex justify-between items-center mb-4 cursor-pointer pt-4 border-t">
+                    <h2 class="text-lg font-semibold text-gray-900">Protected Health Information</h2>
+                    <svg class="w-5 h-5 text-gray-500 transition-transform" :class="{'rotate-180': !open}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                       <path fill-rule="evenodd" d="M14.707 12.707a1 1 0 01-1.414 0L10 9.414l-3.293 3.293a1 1 0 01-1.414-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 010 1.414z" clip-rule="evenodd" />
+                   </svg>
+               </div>
+                <div x-show="open" x-cloak class="space-y-8">
+                    <div>
+                        <textarea rows="4" class="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"></textarea>
+                    </div>
+                    <div>
+                        <h3 class="text-md font-semibold text-gray-800 mb-2">Drug Screens</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 text-xs text-gray-500 font-medium">
+                            <div>
+                                <label class="block mb-1 uppercase">Date Requested</label>
+                                <input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm" placeholder="mm/dd/yyyy">
+                            </div>
+                            <div>
+                                <label class="block mb-1 uppercase">Date of Screen</label>
+                                <input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm" placeholder="mm/dd/yyyy">
+                            </div>
+                            <div>
+                                <label class="block mb-1 uppercase">Person Screened</label>
+                                <input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm">
+                            </div>
+                            <div>
+                                <label class="block mb-1 uppercase">Type of Screen</label>
+                                <input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm">
+                            </div>
+                            <div>
+                                <label class="block mb-1 uppercase">Result</label>
+                                <input type="text" class="w-full border-gray-300 rounded-md shadow-sm text-sm">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-6 mt-6 border-t">
+                        <h3 class="text-md font-semibold text-gray-800 mb-4">Signatures</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="worker-signature-legal" class="block text-sm font-medium text-gray-700">Worker Signature</label>
+                                <textarea id="worker-signature-legal" rows="4" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm"></textarea>
+                                <p class="text-sm text-gray-500 mt-2">10/14/2025</p>
+                            </div>
+                            <div>
+                                <label for="supervisor-signature-legal" class="block text-sm font-medium text-gray-700">Supervisor Signature</label>
+                                <textarea id="supervisor-signature-legal" rows="4" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm"></textarea>
+                                <p class="text-sm text-gray-500 mt-2">10/14/2025</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+             
+        </div>
+    </div>
+
+    <div class="p-6 bg-white border-t border-gray-200 flex justify-end items-center space-x-3">
+        <button class="px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-md shadow-sm hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+            Save Draft
+        </button>
+        <button class="px-4 py-2 text-sm font-medium text-white bg-indigo-600 border border-transparent rounded-md shadow-sm hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+            Submit Case Plan
+        </button>
+    </div>
+
+</div>
+
+<script>
+    function changeTab(event, tabId) {
+        // Hide all tab content
+        document.querySelectorAll('.tab-content').forEach(tabContent => {
+            tabContent.classList.add('hidden');
+        });
+
+        // Deactivate all tab buttons
+        document.querySelectorAll('nav button').forEach(tabButton => {
+            tabButton.classList.remove('tab-active');
+            tabButton.classList.add('tab-inactive');
+        });
+
+        // Show the selected tab content
+        document.getElementById(tabId).classList.remove('hidden');
+
+        // Activate the selected tab button
+        event.currentTarget.classList.add('tab-active');
+        event.currentTarget.classList.remove('tab-inactive');
+    }
+</script>
+  get push-orgin main
